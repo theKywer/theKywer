@@ -40,39 +40,43 @@ Building web applications, REST APIs & Telegram bots.
 
 
 
-🚀 Избранные проекты
-🌙 Luna Market
+
+## 🚀 Избранные проекты
+
+### 🌙 Luna Market
+
+[🌐 Открыть сайт](https://luna-market.onrender.com/) · [💻 Исходный код магазина](https://github.com/theKywer/store-site)
+
 Учебный full-stack магазин цифровых видеоигр.
+
 - Каталог, поиск, фильтры, избранное, корзина и страницы игр
 - Регистрация, подтверждение почты, JWT-авторизация и личный кабинет
 - Заказы, демонстрационная оплата, отзывы и административная панель
 - REST API на Express, PostgreSQL и Prisma ORM
 - Привязка Telegram и уведомления о заказах
-Стек: React · JavaScript · Vite · Node.js · Express · PostgreSQL · Prisma
-Развёртывание: Render + Neon
 
-🌐 Live Demo · 💻 Исходный код
-🤖 Luna Market Bot
+**Стек:** React · JavaScript · Vite · Node.js · Express · PostgreSQL · Prisma
+
+**Развёртывание:** Render + Neon
+
+---
+
+### 🤖 Luna Market Bot
+
+[🤖 Открыть Telegram-бота](https://t.me/LunaMarketGameBot) · [💻 Исходный код бота](https://github.com/theKywer/luna-market-bot)
+
 Отдельный Telegram-бот, интегрированный с магазином через защищённый API.
+
 - Каталог и поиск игр прямо в Telegram
 - Привязка аккаунта к сайту и просмотр истории заказов
 - Уведомления об изменении статуса заказа
 - FAQ и автоматизированная поддержка
-Стек: Python · aiogram 3 · httpx · Telegram Bot API
-Развёртывание: Railway
 
-🤖 Открыть бота · 💻 Исходный код
-Примечание: Luna Market — учебный проект. Оплата и выдаваемые игровые ключи демонстрационные; реальные деньги не списываются.
+**Стек:** Python · aiogram 3 · httpx · Telegram Bot API
 
-🧩 Архитектура Luna Market
-React / Vite (Render)
-        │
-        ▼
-Express REST API (Render) ─────► PostgreSQL (Neon)
-        ▲
-        │ Защищённый HTTPS API
-        │
-Python / aiogram (Railway) ◄──── Telegram
+**Развёртывание:** Railway
+
+
 🎯 Сейчас
 Развиваю навыки Fullstack-разработки: улучшаю архитектуру, тестирование и качество кода. Открыт к возможностям уровня Junior / Trainee.
 <div align="center">
